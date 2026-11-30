@@ -33,6 +33,9 @@
     "onlyBuiltDependencies": [
       "esbuild",
       "svelte-preprocess"
-    ]
+    ],
+    "overrides": {
+      "tmp": "0.2.6"
+    }
   }
 }
