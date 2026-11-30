@@ -20,6 +20,6 @@
 		"@storybook/svelte": "9.1.21",
 		"@storybook/sveltekit": "9.1.21",
 		"@sveltejs/adapter-static": "latest",
-		"vite": "6.4.4"
+		"vite": "6.4.6"
 	}
 }
