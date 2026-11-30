@@ -15,8 +15,8 @@
 	},
 	"dependencies": {
 		"svelte": "5.20.5",
-		"vite": "6.2.0",
-		"@sveltejs/kit": "2.17.3",
+		"vite": "6.4.4",
+		"@sveltejs/kit": "2.57.1",
 		"@lingui/vite-plugin": "5.2.0"
 	}
 }
