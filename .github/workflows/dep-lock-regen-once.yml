@@ -1,8 +1,12 @@
 name: dep-lock-regen-once
 on:
-  workflow_dispatch:
+  push:
+    branches: [fix/deps-cross-spawn-minimatch-2026-12-16]
 permissions:
   contents: write
+concurrency:
+  group: dep-lock-regen-once
+  cancel-in-progress: false
 jobs:
   regen:
     runs-on: ubuntu-latest
