@@ -1,6 +1,7 @@
 name: Lunar Vault CI
 
 on:
+  workflow_dispatch:
   push:
     branches: [main]
   pull_request:
