@@ -80,3 +80,27 @@ body {
 .scroll-light::-webkit-scrollbar-thumb {
 	background: var(--grey);
 }
+
+/* OpenGame accessibility/front-end pass (2026-12-24): keyboard focus must be
+   visible on the HTML controls, the dark frame should declare its scheme so
+   scrollbars/form controls match, and HTML UI motion must honour reduced
+   motion. Pixi canvas animation is unaffected by the CSS rule below. */
+:root {
+	color-scheme: dark;
+}
+
+:focus-visible {
+	outline: 2px solid #ffffff;
+	outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	*,
+	*::before,
+	*::after {
+		animation-duration: 0.01ms !important;
+		animation-iteration-count: 1 !important;
+		transition-duration: 0.01ms !important;
+		scroll-behavior: auto !important;
+	}
+}
